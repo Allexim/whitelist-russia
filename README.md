@@ -1,4 +1,4 @@
-# 🇷🇺 Russian Services & Platforms — 2nd-Level Domains
+# 🇷🇺 Белый список сайтов РФ, цензура интернета [Russian Services & Platforms — 2nd-Level Domains]
 
 [![Format](https://img.shields.io/badge/Format-Markdown%20%26%20Plain%20Text-2ea44f?style=flat-square)](#repository-contents)
 [![Scope](https://img.shields.io/badge/Scope-2nd--Level%20Domains%20(SLDs)-0969da?style=flat-square)](#normalization--scope-rules)
